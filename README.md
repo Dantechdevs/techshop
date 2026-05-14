@@ -172,4 +172,4 @@ Then create resources for Product, Category, Order management.
 ## 📧 Support
 
 For setup assistance: Contact your developer  
-WhatsApp: +254 708 740 608
+WhatsApp: +254 712 328 150
